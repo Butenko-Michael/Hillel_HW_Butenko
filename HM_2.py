@@ -1,0 +1,8 @@
+number = int(input("Please enter 4 digits: "))
+number_1, rest = divmod(number, 1000)
+number_2, rest = divmod(rest, 100)
+number_3, number_4 = divmod(rest, 10)
+print(number_1)
+print(number_2)
+print(number_3)
+print(number_4)
